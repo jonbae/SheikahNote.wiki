@@ -18,9 +18,9 @@
 
 * index on username, unique: true 
 * index on session_token, unique: true
-* has_many notebooks
-* has_many notes
-* has_many tags (?)
+* `has_many :notebooks`
+* `has_many :notes`
+* `has_many :tags` 
 
 ## notebooks 
 
@@ -35,8 +35,8 @@
 | updated_at  | datetime  | not null                       |
 
 * index on author_id 
-* belongs_to: user 
-* has_many: notes
+* `belongs_to :user` 
+* `has_many :notes`
 
 
 ## notes 
@@ -55,9 +55,9 @@
 
 * index on author_id
 * index on notebook_id 
-* belongs_to: user 
-* belongs_to: notebook 
-* has_many: taggings 
+* `belongs_to :user` 
+* `belongs_to :notebook` 
+* `has_many :taggings`
 
 
 ## tags 
@@ -73,10 +73,9 @@
 | updated_at  | datetime  | not null                       |
 
 
-* user_id (?) 
-* belongs_to: user (?)
-* index on user_id, unique: true (?) 
-* has_many: taggings 
+* index on user_id, unique: true 
+* belongs_to :user 
+* `has_many :taggings` 
 
 ## taggings 
 
@@ -92,5 +91,5 @@
 | updated_at  | datetime  | not null                       |
 
 * index on tag_id, note_id, unique: true
-* belongs_to: tag
-* belongs_to: note
+* `belongs_to :tag`
+* `belongs_to :note`
