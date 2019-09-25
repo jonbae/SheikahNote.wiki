@@ -67,6 +67,7 @@
 
 * user_id (?) 
 * belongs_to: user (?)
+* index on user_id, unique: true (?) 
 * has_many: taggings 
 
 ## taggings 
@@ -80,5 +81,6 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* index on tag_id, note_id, unique: true
 * belongs_to: tag
 * belongs_to: note
