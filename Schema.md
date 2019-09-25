@@ -18,6 +18,7 @@
 * index on session_token, unique: true
 * has_many notebooks
 * has_many notes
+* has_many tags (?)
 
 ## notebooks 
 
@@ -50,7 +51,7 @@
 * index on notebook_id, unique: true 
 * belongs_to: user 
 * belongs_to: notebook 
-
+* has_many: taggings 
 
 
 ## tags 
@@ -63,6 +64,11 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+
+user_id (?) 
+belongs_to: user (?)
+has_many: taggings 
+
 ## taggings 
 
 | column name | data type | details                        |
@@ -74,3 +80,5 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+belongs_to: tag
+belongs_to: note
