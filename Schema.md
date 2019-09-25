@@ -31,8 +31,8 @@
 | updated_at  | datetime  | not null                       |
 
 * index on author_id 
-* belongs_to user 
-* has_many notes
+* belongs_to: user 
+* has_many: notes
 
 
 ## notes 
