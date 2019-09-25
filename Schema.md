@@ -65,9 +65,9 @@
 | updated_at  | datetime  | not null                       |
 
 
-user_id (?) 
-belongs_to: user (?)
-has_many: taggings 
+* user_id (?) 
+* belongs_to: user (?)
+* has_many: taggings 
 
 ## taggings 
 
@@ -80,5 +80,5 @@ has_many: taggings
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-belongs_to: tag
-belongs_to: note
+* belongs_to: tag
+* belongs_to: note
