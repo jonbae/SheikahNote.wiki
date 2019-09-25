@@ -4,6 +4,8 @@
 
 ## users 
 
+***
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -22,6 +24,8 @@
 
 ## notebooks 
 
+***
+
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -36,6 +40,8 @@
 
 
 ## notes 
+
+***
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -56,6 +62,8 @@
 
 ## tags 
 
+***
+
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -71,6 +79,8 @@
 * has_many: taggings 
 
 ## taggings 
+
+***
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
