@@ -53,8 +53,8 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on author_id, unique: true
-* index on notebook_id, unique: true 
+* index on author_id
+* index on notebook_id 
 * belongs_to: user 
 * belongs_to: notebook 
 * has_many: taggings 
