@@ -24,6 +24,22 @@
       }
       
     }
+
+    users: {
+      11: {
+        id: 11,
+        username: "zelda",
+        authoredNoteIds: [1, 2],  
+        authoredNotebookIds: [3]   
+      },
+      25: {
+        id: 25,
+        username: "green_tunic_link",
+        authoredNoteIds: [9],
+        authoredNotebookIds: [1, 2, 4]   
+      }
+    },
+ 
     notes: {
       1: {
         id: 1, 
