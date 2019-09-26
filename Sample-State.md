@@ -103,14 +103,14 @@
 
     }
   }
-    ui: {
-    loading: true/false
-    },
-    errors: {
-      login: ["Incorrect username/password combination"],
-      noteForm: ["Note content cannot be blank"],
-    },
-    session: { currentUserId: 25 }
+  ui: {
+  loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    noteForm: ["Note content cannot be blank"],
+  },
+  session: { currentUserId: 25 }
   }
 } 
 ```
