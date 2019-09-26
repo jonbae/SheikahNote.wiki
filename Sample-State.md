@@ -1,4 +1,5 @@
-```js {
+```js 
+{
   entities: {
     notebooks: {
       1: {
@@ -95,4 +96,5 @@
     },
     session: { currentUserId: 25 }
   }
-} ```
+} 
+```
