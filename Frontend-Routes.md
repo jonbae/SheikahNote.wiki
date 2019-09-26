@@ -3,6 +3,8 @@
     * NavBar
     * Main
 
+The following routes will be rendered in `Main`. 
+
 * /
   * Splash (?)
 * /login
