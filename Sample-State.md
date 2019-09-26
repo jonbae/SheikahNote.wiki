@@ -1,26 +1,26 @@
-```js 
+```js
 {
   entities: {
     notebooks: {
       1: {
         id: 1, 
         title: "orcarina of time", 
-        author_id: 11, 
+        authorId: 11, 
       },
       2: {
         id: 2, 
         title: "majora's mask", 
-        author_id: 18, 
+        authorId: 18, 
       },
       3: {
         id: 3, 
         title: "breath of the wild", 
-        author_id: 6, 
+        authorId: 6, 
       },
       4: {
         id: 4, 
         title: "wind waker", 
-        author_id: 20, 
+        authorId: 20, 
       }
       
     }
@@ -40,6 +40,8 @@
       }
     },
  
+
+
     notes: {
       1: {
         id: 1, 
@@ -53,8 +55,8 @@
         I suppose I should turn in for the night.
 
         P.S. Tomorrow my father is assigning HIM as my appointed knight...",
-        author_id: 1,
-        notebook_id: 3
+        authorId: 1,
+        notebookId: 3
       },
       
       2: {
@@ -68,16 +70,16 @@
         It makes my imagination run wild, guessing at what he is thinking but will not say. 
         What does the boy chosen by the sword that seals the darkness think of me? Will I ever truly know? Then, I suppose it's simple. 
         A daughter of Hyrule's royal family yet unable to use sealing magic... He must despise me." ,
-        author_id: 1,
-        notebook_id: 3
+        authorId: 1,
+        notebookId: 3
       },
 
       3: {
         id: 3, 
         title: "navi" 
         content: "hey listen", 
-        author_id: 2, 
-        notebook_id: 1
+        authorId: 2, 
+        notebookId: 1
       }
       
     }
@@ -86,19 +88,19 @@
       1: {
         id: 1, 
         name: red, 
-        user_id: 1
+        userId: 1
       },
       
       2: {
         id: 2, 
         name: yellow, 
-        user_id: 3
+        userId: 3
       },
       
       3: {
         id: 3, 
         name: green, 
-        user_id: 6
+        userId: 6
       }
 
     }
@@ -112,5 +114,5 @@
   },
   session: { currentUserId: 25 }
   }
-} 
+}
 ```
