@@ -6,21 +6,26 @@
         id: 1, 
         title: "ocarina of time", 
         authorId: 11, 
+        noteIds: [3]
+
       },
       2: {
         id: 2, 
         title: "majora's mask", 
         authorId: 18, 
+        noteIds: []
       },
       3: {
         id: 3, 
         title: "breath of the wild", 
         authorId: 6, 
+        noteIds: [1,2]
       },
       4: {
         id: 4, 
         title: "wind waker", 
         authorId: 20, 
+        noteIds: []
       }
       
     }
@@ -56,7 +61,9 @@
 
         P.S. Tomorrow my father is assigning HIM as my appointed knight...",
         authorId: 1,
-        notebookId: 3
+        notebookId: 3,
+        tagIds: [1,2]
+
       },
       
       2: {
@@ -71,7 +78,9 @@
         What does the boy chosen by the sword that seals the darkness think of me? Will I ever truly know? Then, I suppose it's simple. 
         A daughter of Hyrule's royal family yet unable to use sealing magic... He must despise me." ,
         authorId: 1,
-        notebookId: 3
+        notebookId: 3,
+        tagIds: [1,2]
+
       },
 
       3: {
@@ -80,6 +89,8 @@
         content: "hey listen", 
         authorId: 2, 
         notebookId: 1
+        tagIds: [1,3]
+
       }
       
     }
