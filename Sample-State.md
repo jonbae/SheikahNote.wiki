@@ -89,7 +89,7 @@
         content: "hey listen", 
         authorId: 2, 
         notebookId: 1
-        tagIds: [1,3]
+        tagIds: [3]
 
       }
       
