@@ -7,4 +7,5 @@ Welcome to the SheikahNote wiki!
 * [Sample State](https://github.com/jonbae/SheikahNote/wiki/Sample-State)
 
 * Frontend routes and components 
-* Backend routes 
+
+* [Backend Routes](https://github.com/jonbae/SheikahNote/wiki/Backend-Routes)
