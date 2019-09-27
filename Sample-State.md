@@ -99,19 +99,19 @@
       1: {
         id: 1, 
         name: red, 
-        userId: 1
+
       },
       
       2: {
         id: 2, 
         name: yellow, 
-        userId: 3
+
       },
       
       3: {
         id: 3, 
         name: green, 
-        userId: 6
+
       }
 
     }
