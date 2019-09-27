@@ -47,7 +47,7 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null, indexed              |
-| content     | string    | not null                       |
+| content     | text      | not null                       |
 | author_id   | integer   | not null, indexed, foreign_key |
 | notebook_id | integer   | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
@@ -68,13 +68,9 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null, indexed              |
-| user_id     | integer   | not null, indexed, foreign_key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-
-* index on user_id, unique: true 
-* belongs_to :user 
 * `has_many :taggings` 
 
 ## taggings 
