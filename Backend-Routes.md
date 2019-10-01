@@ -33,8 +33,6 @@
 
 ### tags 
 
-* `GET` /api/tags - returns all tags 
-* `GET` /api/tags/:tagId - returns list of notes for specified tag 
 * `POST` /api/tags - create a tag 
 * `DELETE` /api/tags/:tagId - remove a tag 
 
